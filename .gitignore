@@ -1,0 +1,23 @@
+# 构建输出
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# 编译产物
+*.exe
+*.exe.config
+*.exe.bak
+*.bak
+*.tmp-*
+
+# 运行时数据
+logs/
+backups/
+presets/
+state.json
+managed-links.json
+managed-links.json.tmp-*
+cn-names.json
+.r3launcher-root-stash/
