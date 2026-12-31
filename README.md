@@ -2,6 +2,8 @@
 
 面向《骑马与砍杀 2：霸主》的第三方启动器 / Mod 管理器（C# WinForms，.NET Framework 4.7.2，无需第三方运行库）。
 
+> 编译版本可从 [Releases](../../releases) 下载，直接运行 `r3ptili4nLauncher.exe` 即可。
+
 ## 功能特性
 
 - **Mod 库与版本隔离**：支持 `自动` / `传统模式` / `指定版本` 三种 Mod 库模式，自动扫描根 `Modules`、版本库 `Modules\<版本>` 与 Steam 创意工坊 Mod。
@@ -83,3 +85,7 @@
 --mod-library <ver>    指定版本库 / traditional
 --cleanup-links        清理版本库镜像（内部使用）
 ```
+
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源。
